@@ -1,0 +1,1 @@
+This repo contains Fortran code that uses several different techniques to allocate a raw C pointer on the GPU device and then associate a Fortran pointer.  If you have an NVHPC compiler, then it can be built by typing make.  
